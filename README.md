@@ -1,5 +1,11 @@
 # Samsung Galaxy S10 5G battery health reset — no root, no paid tools
 
+**Authors / 공동 저자: ClubAqua & ChatGPT**
+
+- ClubAqua: project initiative, hands-on testing and validation / 기획·실증 테스트 및 검증
+- ChatGPT: collaborative troubleshooting, technical analysis and documentation / 공동 문제 해결·기술 분석 및 문서화
+- First published / 최초 공개: 2026-11-27
+
 [한국어 안내](#한국어)
 
 ## Verified case — 2026-11-27
